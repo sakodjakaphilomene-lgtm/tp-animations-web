@@ -1,34 +1,27 @@
-# TP Animations Web
-Projet pédagogique — intégration HTML/CSS + animations JS.
-## Structure
-- `index.html` : page principale
-- `css/style.css` : styles
-- `js/main.js` : animations JS
+# Motion — landing page animée
 
-# Motion — Landing page animée
-Landing page moderne intégrant HTML sémantique, CSS (Flexbox/Grid/animations) et
-animations JavaScript via IntersectionObserver et requestAnimationFrame.
-## ■ Démo
-[Voir la démo en ligne](https://VOTRE-USER.github.io/tp-animations-web)
-## ■ Stack technique
-- HTML5 sémantique
-- CSS3 (variables, Flexbox, Grid, @keyframes, prefers-reduced-motion)
-- JavaScript Vanilla (IntersectionObserver, requestAnimationFrame)
-## ■ Structure
+Landing page moderne réalisée en TP d'intégration web : HTML sémantique, mise en page en CSS (Flexbox, Grid) et animations en JavaScript.
+
+## Ce que montre le projet
+- Apparition des sections au défilement (`IntersectionObserver`)
+- Compteurs animés (`requestAnimationFrame`)
+- Défilement fluide vers les ancres
+- Animations CSS (`@keyframes`) qui respectent le réglage « réduire les animations » du système (`prefers-reduced-motion`)
+- Mise en page responsive
+
+## Technologies
+HTML5, CSS3 (variables, Flexbox, Grid, animations), JavaScript sans bibliothèque.
+
+## Structure
 ```
-tp-animations-web/
-■■■ index.html
-■■■ css/
-■ ■■■ style.css
-■■■ js/
-■ ■■■ main.js
-■■■ README.md
+index.html     page principale
+css/style.css  styles
+js/main.js     animations
 ```
-## ■ Workflow Git
-Une branche par section, mergée sur `main` après validation.
-## ■ Installation locale
-```bash
-git clone https://github.com/VOTRE-USER/tp-animations-web.git
-cd tp-animations-web
-# Ouvrir index.html dans un navigateur
-```
+
+## Lancer le projet
+Ouvrir `index.html` dans un navigateur.
+
+---
+
+© 2026 DJAKA
